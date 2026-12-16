@@ -1,0 +1,1 @@
+I left the totals doubled for one sprint; customers' integrations now divide by two to compensate, so my fix would be the breaking change — the bug shipped, then became the spec.
